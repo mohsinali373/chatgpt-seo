@@ -35,7 +35,7 @@ Open a quest, copy its prompt, and bring your evidence to ChatGPT.
 
 **Turn a page, draft, or SEO export into a sourced fix plan inside ChatGPT.**
 
-SEO-pro by Daniel Agrici brings focused SEO workflows to the conversation: inspect the evidence, explain the problem, and give you a change you can check.
+SEO-pro by Mohsin Ali brings focused SEO workflows to the conversation: inspect the evidence, explain the problem, and give you a change you can check.
 
 **Your loadout**
 
@@ -200,7 +200,7 @@ The plugin includes no hosted MCP server, OAuth client, crawler installation, re
 
 ## Your data
 
-The package has no publisher-operated server or telemetry. It does not send your task inputs or results to Daniel Agrici. ChatGPT and tools you authorize process data under their own settings and policies. Files may remain in your chat or workspace.
+The package has no publisher-operated server or telemetry. It does not send your task inputs or results to Mohsin Ali. ChatGPT and tools you authorize process data under their own settings and policies. Files may remain in your chat or workspace.
 
 Share only the material the task needs. Remove credentials and unrelated personal information from exports. GitHub issues are public: use a small, redacted example for support.
 
@@ -262,4 +262,4 @@ Publisher community: [AI Marketing Hub Pro](https://www.skool.com/ai-marketing-h
 
 [MIT](LICENSE) applies to the code and workflows except the attributed FLOW material, which uses [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Read [NOTICE](NOTICE.md) for the boundary and logo rights.
 
-Adapted from the public [Claude SEO](https://github.com/AgriciDaniel/claude-seo) project at its recorded commit. [Provenance](plugins/ai-marketing-hub-seo/provenance.json) retains the source and adaptation details. No private Pro source is included.
+Adapted from the public [Claude SEO](https://github.com/mohsinali373/claude-seo) project at its recorded commit. [Provenance](plugins/ai-marketing-hub-seo/provenance.json) retains the source and adaptation details. No private Pro source is included.
